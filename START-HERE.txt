@@ -1,0 +1,42 @@
+# Learner Engagement & Interaction — website preview
+
+## Open it on your computer
+1. Extract this ZIP (Windows: right-click > Extract All).
+2. Open index.html in your browser.
+3. Keep all of the extracted files and the assets folder together.
+
+## Put it online with GitHub Pages
+1. Sign in at github.com and create a NEW repository named learner-engagement-module.
+2. Choose Public if using GitHub Free, and add a README when creating the repository.
+3. Open the repository, choose Add file > Upload files, and drag in the CONTENTS of this extracted folder: all HTML files, styles.css, and the assets folder. Do not upload the ZIP or the enclosing folder.
+4. Commit the upload. index.html must appear in the repository's top-level file list, beside styles.css and assets.
+5. Open Settings > Pages. Under Build and deployment, choose Deploy from a branch. Choose main and / (root), then Save.
+6. When deployment finishes, copy the published site URL shown on that page.
+7. Test it in a private/incognito window. Check navigation, video, audio, and documents.
+
+GitHub reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Add the link to Figma Sites
+1. On your Canvas project page, add or select an Explore the Module button.
+2. In the right sidebar, find Link > Create link.
+3. Paste your published GitHub Pages URL. Leave Open in a new tab enabled.
+4. Preview your site, test the button, and publish your Figma site update when ready.
+
+Figma reference: https://help.figma.com/hc/en-us/articles/31242823085207-Add-links-to-a-site
+
+## What is included
+- Only the Learner Engagement & Interaction module; the other four groups' modules are excluded.
+- Eight pages with module navigation and Previous/Next links.
+- Original exported lesson content, introduction video, Lesson 1 audio and transcript, introduction transcript, and two Lesson 3 images.
+- Collaborative credit: Ashlyn Graham, Laurymar Figueroa, Macie Tice.
+- Ashlyn's contribution is described as Lesson 1, interaction-type matching activity design, and supplemental readings.
+
+## Limits of this export
+- The six matching scenario cards and working matching interaction are not present in the original export. Only the exported instructions are included here. No replacement questions or game have been invented.
+- The export contains a separate empty Match the Interaction Type assignment. It is represented together with the activity instructions on activity-1.html, directly after Lesson 1.
+- Discussion and assignment instructions are readable; posting, submission, gradebook, and instructor feedback require Canvas.
+- External readings remain links; UWF library and Canvas links may require institutional access. External sites were not copied or independently verified.
+- Original references to Canvas, deadlines, and the instructional team are preserved as part of the course sample.
+- This is a standalone adaptation of exported content, not a live Canvas course. It has not been published online.
+
+To restore the matching activity, add the original activity's public link or embed to activity-1.html, or provide its original source for a separate adaptation.
